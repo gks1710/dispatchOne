@@ -1,0 +1,2641 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FestiveFrame | Festival & Event Posts with Your Brand</title>
+    <meta name="description" content="Get ready-to-post festival and event images for your business, with your logo, banner and contact details added. 160+ Indian, regional and international festivals.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      /* ============ THEME ============ */
+      :root {
+        --bg: #0c0a1d;
+        --bg2: #141130;
+        --card: rgba(255, 255, 255, .05);
+        --line: rgba(255, 255, 255, .1);
+        --text: #f4f1ff;
+        --muted: #a9a3c9;
+        --saf: #ff9933;
+        --pink: #ff3d7f;
+        --violet: #8b5cf6;
+        --grad: linear-gradient(135deg, #ff9933 0%, #ff3d7f 55%, #8b5cf6 100%);
+        --radius: 20px;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 90px
+      }
+
+      body {
+        font-family: 'Poppins', sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        overflow-x: hidden;
+        padding-bottom: 110px
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        background:
+          radial-gradient(800px 500px at 10% -10%, rgba(255, 153, 51, .18), transparent 60%),
+          radial-gradient(700px 500px at 100% 20%, rgba(139, 92, 246, .2), transparent 60%),
+          radial-gradient(600px 500px at 50% 110%, rgba(255, 61, 127, .15), transparent 60%);
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: 'Playfair Display', serif;
+        line-height: 1.15;
+        font-weight: 700
+      }
+
+      a {
+        color: inherit
+      }
+
+      button,
+      input,
+      select,
+      textarea {
+        font-family: inherit
+      }
+
+      .container {
+        width: min(1200px, 92%);
+        margin: auto
+      }
+
+      section {
+        padding: 95px 0;
+        position: relative
+      }
+
+      .section-head {
+        text-align: center;
+        max-width: 720px;
+        margin: 0 auto 56px
+      }
+
+      .eyebrow {
+        color: var(--saf);
+        text-transform: uppercase;
+        letter-spacing: .2em;
+        font-size: .74rem;
+        font-weight: 600
+      }
+
+      .section-head h2 {
+        font-size: clamp(1.9rem, 4vw, 2.9rem);
+        margin: 12px 0
+      }
+
+      .section-head p {
+        color: var(--muted)
+      }
+
+      .grad-text {
+        background: var(--grad);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent
+      }
+
+      .muted {
+        color: var(--muted);
+        font-size: .9rem
+      }
+
+      /* ============ BUTTONS ============ */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 14px 26px;
+        border-radius: 999px;
+        font-weight: 600;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+        transition: .3s;
+        font-size: .95rem
+      }
+
+      .btn-primary {
+        background: var(--grad);
+        color: #fff;
+        box-shadow: 0 10px 30px -10px rgba(255, 61, 127, .6)
+      }
+
+      .btn-primary:hover {
+        translate: 0 -3px;
+        box-shadow: 0 16px 40px -10px rgba(255, 61, 127, .85)
+      }
+
+      .btn-ghost {
+        background: var(--card);
+        border: 1px solid var(--line);
+        color: var(--text)
+      }
+
+      .btn-ghost:hover {
+        border-color: var(--saf)
+      }
+
+      .btn-sm {
+        padding: 10px 18px;
+        font-size: .85rem
+      }
+
+      .btn-block {
+        width: 100%
+      }
+
+      .btn:focus-visible,
+      .fcard:focus-visible,
+      .plan:focus-visible {
+        outline: 2px solid var(--saf);
+        outline-offset: 3px
+      }
+
+      /* ============ NAV ============ */
+      .nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        padding: 20px 0;
+        transition: .3s
+      }
+
+      .nav.scrolled {
+        background: rgba(12, 10, 29, .82);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        padding: 12px 0;
+        border-bottom: 1px solid var(--line)
+      }
+
+      .nav .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px
+      }
+
+      .logo {
+        font-family: 'Playfair Display', serif;
+        font-weight: 700;
+        font-size: 1.35rem;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        gap: 8px
+      }
+
+      .logo span {
+        background: var(--grad);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent
+      }
+
+      .menu {
+        display: flex;
+        gap: 32px
+      }
+
+      .menu a {
+        color: var(--muted);
+        text-decoration: none;
+        font-size: .92rem;
+        transition: .2s
+      }
+
+      .menu a:hover {
+        color: var(--text)
+      }
+
+      .nav-right {
+        display: flex;
+        align-items: center;
+        gap: 12px
+      }
+
+      .burger {
+        display: none;
+        background: none;
+        border: none;
+        color: var(--text);
+        font-size: 1.7rem;
+        cursor: pointer;
+        line-height: 1
+      }
+
+      /* ============ HERO ============ */
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        padding: 140px 0 90px
+      }
+
+      .hero .container {
+        display: grid;
+        grid-template-columns: 1.1fr .9fr;
+        gap: 60px;
+        align-items: center
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 16px;
+        border-radius: 999px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        font-size: .82rem;
+        color: var(--muted)
+      }
+
+      .hero h1 {
+        font-size: clamp(2.5rem, 6vw, 4.3rem);
+        margin: 22px 0 18px
+      }
+
+      .hero p.lead {
+        color: var(--muted);
+        font-size: 1.05rem;
+        max-width: 540px
+      }
+
+      .cta {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+        margin: 34px 0 28px
+      }
+
+      .trust {
+        display: flex;
+        gap: 18px;
+        flex-wrap: wrap;
+        font-size: .86rem;
+        color: var(--muted)
+      }
+
+      .visual {
+        position: relative;
+        width: 100%;
+        max-width: 520px;
+        aspect-ratio: 1/1.2;
+        margin-left: auto
+      }
+
+      .post-mock {
+        position: absolute;
+        width: 46%;
+        aspect-ratio: 4/5;
+        border-radius: 24px;
+        padding: 20px;
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        overflow: hidden;
+        box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .6);
+        animation: float 6s ease-in-out infinite
+      }
+
+      .post-mock::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle at 85% 8%, rgba(255, 255, 255, .35), transparent 50%);
+        pointer-events: none
+      }
+
+      .pm1 {
+        top: 0;
+        left: 0;
+        background: linear-gradient(160deg, #ff9933, #e11d48);
+        rotate: -5deg
+      }
+
+      .pm2 {
+        top: 12%;
+        left: 50%;
+        background: linear-gradient(160deg, #6366f1, #ec4899);
+        rotate: 4deg;
+        animation-delay: -2s;
+        z-index: 2
+      }
+
+      .pm3 {
+        top: 50%;
+        left: 14%;
+        background: linear-gradient(160deg, #16a34a, #14b8a6);
+        rotate: -2deg;
+        animation-delay: -4s;
+        z-index: 1
+      }
+
+      .pm-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: .68rem;
+        opacity: .95;
+        gap: 6px
+      }
+
+      .pm-logo {
+        background: rgba(255, 255, 255, .22);
+        padding: 4px 10px;
+        border-radius: 8px;
+        font-weight: 600
+      }
+
+      .pm-emoji {
+        font-size: clamp(2rem, 4vw, 2.8rem)
+      }
+
+      .post-mock h3 {
+        font-size: clamp(1.1rem, 2.6vw, 1.6rem);
+        margin-top: 6px
+      }
+
+      .post-mock p {
+        font-size: .72rem;
+        opacity: .9
+      }
+
+      .pm-foot {
+        font-size: .68rem;
+        opacity: .9;
+        border-top: 1px solid rgba(255, 255, 255, .3);
+        padding-top: 8px
+      }
+
+      @keyframes float {
+
+        0%,
+        100% {
+          translate: 0 0
+        }
+
+        50% {
+          translate: 0 -14px
+        }
+      }
+
+      /* ============ STATS / STEPS ============ */
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+        margin-top: -30px;
+        position: relative;
+        z-index: 2
+      }
+
+      .stat {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 26px 18px;
+        text-align: center;
+        backdrop-filter: blur(8px)
+      }
+
+      .stat b {
+        font-family: 'Playfair Display', serif;
+        font-size: 2.3rem;
+        display: block
+      }
+
+      .stat span {
+        color: var(--muted);
+        font-size: .88rem
+      }
+
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 22px
+      }
+
+      .step {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 30px 24px;
+        position: relative
+      }
+
+      .step .num {
+        width: 48px;
+        height: 48px;
+        border-radius: 14px;
+        background: var(--grad);
+        display: grid;
+        place-items: center;
+        font-weight: 700;
+        margin-bottom: 18px;
+        font-size: 1.1rem
+      }
+
+      .step h3 {
+        font-size: 1.2rem;
+        margin-bottom: 8px
+      }
+
+      .step p {
+        color: var(--muted);
+        font-size: .92rem
+      }
+
+      /* ============ PLANS ============ */
+      .plan-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 26px;
+        align-items: stretch
+      }
+
+      .plan {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 28px;
+        padding: 36px 30px;
+        position: relative;
+        cursor: pointer;
+        transition: .35s;
+        display: flex;
+        flex-direction: column
+      }
+
+      .plan:hover {
+        border-color: rgba(255, 255, 255, .25)
+      }
+
+      .plan.active {
+        border-color: var(--pink);
+        background: linear-gradient(180deg, rgba(255, 61, 127, .14), rgba(255, 255, 255, .03));
+        box-shadow: 0 30px 60px -30px rgba(255, 61, 127, .55);
+        translate: 0 -8px
+      }
+
+      .plan .badge {
+        position: absolute;
+        top: -14px;
+        left: 50%;
+        translate: -50% 0;
+        background: var(--grad);
+        padding: 6px 16px;
+        border-radius: 999px;
+        font-size: .75rem;
+        font-weight: 600;
+        white-space: nowrap
+      }
+
+      .plan h3 {
+        font-size: 1.6rem
+      }
+
+      .plan .tagline {
+        color: var(--muted);
+        font-size: .88rem;
+        margin-bottom: 18px
+      }
+
+      .price {
+        font-family: 'Playfair Display', serif;
+        font-size: 2.9rem;
+        font-weight: 700;
+        margin-bottom: 18px
+      }
+
+      .price small {
+        font-family: 'Poppins', sans-serif;
+        font-size: .95rem;
+        color: var(--muted);
+        font-weight: 400
+      }
+
+      .feat {
+        list-style: none;
+        margin-bottom: 26px;
+        flex: 1
+      }
+
+      .feat li {
+        padding: 9px 0;
+        color: var(--muted);
+        font-size: .92rem;
+        border-bottom: 1px dashed var(--line)
+      }
+
+      .feat li::before {
+        content: "✓";
+        color: var(--saf);
+        font-weight: 700;
+        margin-right: 10px
+      }
+
+      .plan-note {
+        text-align: center;
+        color: var(--muted);
+        font-size: .88rem;
+        margin-top: 30px
+      }
+
+      /* ============ FESTIVALS ============ */
+      .toolbar {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        margin-bottom: 24px
+      }
+
+      .search-row {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap
+      }
+
+      .search {
+        flex: 1;
+        min-width: 220px;
+        position: relative
+      }
+
+      .search input {
+        width: 100%;
+        padding: 14px 18px 14px 44px;
+        border-radius: 999px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        color: var(--text);
+        font-size: .95rem
+      }
+
+      .search::before {
+        content: "🔍";
+        position: absolute;
+        left: 16px;
+        top: 50%;
+        translate: 0 -50%;
+        font-size: .9rem
+      }
+
+      .search input:focus,
+      .field input:focus,
+      .field select:focus,
+      .field textarea:focus,
+      select.sort:focus {
+        outline: none;
+        border-color: var(--saf);
+        box-shadow: 0 0 0 3px rgba(255, 153, 51, .15)
+      }
+
+      select.sort {
+        padding: 14px 18px;
+        border-radius: 999px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        color: var(--text);
+        font-size: .9rem
+      }
+
+      select option {
+        background: #141130;
+        color: #f4f1ff
+      }
+
+      .chips {
+        display: flex;
+        gap: 10px;
+        overflow-x: auto;
+        padding-bottom: 6px;
+        scrollbar-width: none
+      }
+
+      .chips::-webkit-scrollbar {
+        display: none
+      }
+
+      .chip {
+        flex: 0 0 auto;
+        padding: 10px 18px;
+        border-radius: 999px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        color: var(--muted);
+        cursor: pointer;
+        font-size: .88rem;
+        transition: .2s
+      }
+
+      .chip:hover {
+        color: var(--text)
+      }
+
+      .chip.active {
+        background: var(--grad);
+        border-color: transparent;
+        color: #fff;
+        font-weight: 600
+      }
+
+      #count {
+        color: var(--muted);
+        font-size: .88rem;
+        margin-bottom: 18px
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 16px
+      }
+
+      .fcard {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 20px 18px 18px 22px;
+        cursor: pointer;
+        transition: .25s;
+        position: relative;
+        overflow: hidden;
+        text-align: left;
+        color: var(--text);
+        min-height: 150px;
+        display: flex;
+        flex-direction: column
+      }
+
+      .fcard::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 4px;
+        background: var(--c)
+      }
+
+      .fcard:hover {
+        translate: 0 -4px;
+        border-color: rgba(255, 255, 255, .25)
+      }
+
+      .fcard.sel {
+        border-color: var(--pink);
+        background: linear-gradient(160deg, rgba(255, 61, 127, .16), rgba(255, 255, 255, .03))
+      }
+
+      .fcard .em {
+        font-size: 2rem;
+        line-height: 1
+      }
+
+      .fcard h4 {
+        font-size: 1rem;
+        margin: 12px 0 auto;
+        font-weight: 600;
+        font-family: 'Poppins', sans-serif;
+        padding-right: 28px
+      }
+
+      .fcard .meta {
+        font-size: .74rem;
+        color: var(--muted);
+        display: flex;
+        justify-content: space-between;
+        margin-top: 12px
+      }
+
+      .tick {
+        position: absolute;
+        top: 14px;
+        right: 14px;
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        border: 2px solid var(--line);
+        display: grid;
+        place-items: center;
+        font-size: .8rem;
+        font-weight: 700;
+        transition: .2s
+      }
+
+      .fcard.sel .tick {
+        background: var(--pink);
+        border-color: var(--pink);
+        color: #fff
+      }
+
+      .empty {
+        grid-column: 1/-1;
+        text-align: center;
+        color: var(--muted);
+        padding: 40px
+      }
+
+      /* Bottom selection dock */
+      .dock {
+        position: fixed;
+        bottom: 16px;
+        left: 50%;
+        translate: -50% 220%;
+        z-index: 90;
+        width: min(760px, 94%);
+        background: rgba(20, 17, 48, .94);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 10px 10px 10px 22px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        box-shadow: 0 20px 50px -10px rgba(0, 0, 0, .6);
+        transition: translate .45s cubic-bezier(.2, .8, .2, 1)
+      }
+
+      .dock.show {
+        translate: -50% 0
+      }
+
+      .dock-info {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        min-width: 0
+      }
+
+      .dock-count {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        background: var(--grad);
+        display: grid;
+        place-items: center;
+        font-weight: 700;
+        flex: 0 0 auto
+      }
+
+      .dock-info strong {
+        display: block;
+        font-size: .95rem;
+        white-space: nowrap
+      }
+
+      .dock-info small {
+        color: var(--muted);
+        font-size: .78rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: block
+      }
+
+      .dock .btn {
+        flex: 0 0 auto
+      }
+
+      /* ============ BRAND KIT ============ */
+      .brand-grid {
+        display: grid;
+        grid-template-columns: 1.05fr .95fr;
+        gap: 40px;
+        align-items: start
+      }
+
+      .panel {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 28px;
+        padding: 32px
+      }
+
+      .panel h3 {
+        font-size: 1.4rem;
+        margin-bottom: 6px
+      }
+
+      .panel>p {
+        color: var(--muted);
+        font-size: .9rem;
+        margin-bottom: 24px
+      }
+
+      .row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px
+      }
+
+      .field {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        margin-bottom: 16px
+      }
+
+      .field label,
+      .lbl {
+        font-size: .82rem;
+        color: var(--muted)
+      }
+
+      .field input,
+      .field textarea,
+      .field select {
+        background: rgba(255, 255, 255, .04);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 12px 14px;
+        color: var(--text);
+        font-size: .95rem;
+        width: 100%
+      }
+
+      .field textarea {
+        resize: vertical;
+        min-height: 80px
+      }
+
+      .req {
+        color: var(--pink)
+      }
+
+      .upload {
+        border: 2px dashed var(--line);
+        border-radius: 16px;
+        padding: 16px;
+        text-align: center;
+        cursor: pointer;
+        color: var(--muted);
+        font-size: .84rem;
+        position: relative;
+        overflow: hidden;
+        min-height: 96px;
+        display: grid;
+        place-items: center;
+        transition: .2s
+      }
+
+      .upload:hover {
+        border-color: var(--saf)
+      }
+
+      .upload input {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        cursor: pointer;
+        width: 100%;
+        height: 100%
+      }
+
+      .upload img {
+        max-height: 70px;
+        max-width: 100%;
+        border-radius: 8px
+      }
+
+      .upload .up-text {
+        pointer-events: none
+      }
+
+      .colors {
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        flex-wrap: wrap;
+        margin-bottom: 18px
+      }
+
+      .colors label {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: .85rem;
+        color: var(--muted)
+      }
+
+      .colors input[type=color] {
+        width: 46px;
+        height: 46px;
+        border: none;
+        border-radius: 12px;
+        background: none;
+        cursor: pointer;
+        padding: 0
+      }
+
+      .style-opts {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        margin-bottom: 6px
+      }
+
+      .style-opts input {
+        position: absolute;
+        opacity: 0;
+        pointer-events: none
+      }
+
+      .opt {
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 14px 10px;
+        text-align: center;
+        cursor: pointer;
+        font-size: .85rem;
+        transition: .2s;
+        position: relative
+      }
+
+      .opt small {
+        display: block;
+        color: var(--muted);
+        font-size: .72rem
+      }
+
+      .opt:has(input:checked) {
+        border-color: var(--pink);
+        background: rgba(255, 61, 127, .1)
+      }
+
+      .opt:has(input:focus-visible) {
+        outline: 2px solid var(--saf)
+      }
+
+      .preview-wrap {
+        position: sticky;
+        top: 110px
+      }
+
+      .preview-wrap .lbl {
+        display: block;
+        margin-bottom: 10px;
+        font-size: .85rem
+      }
+
+      .post {
+        aspect-ratio: 4/5;
+        border-radius: 24px;
+        position: relative;
+        overflow: hidden;
+        color: #fff;
+        background: linear-gradient(160deg, var(--p, #ff9933), var(--s, #ff3d7f));
+        display: flex;
+        flex-direction: column;
+        padding: 9%;
+        box-shadow: 0 30px 60px -25px rgba(0, 0, 0, .7);
+        transition: background .3s
+      }
+
+      .post .banner {
+        position: absolute;
+        inset: 0;
+        background-size: cover;
+        background-position: center;
+        opacity: .28;
+        background-image: none
+      }
+
+      .post .frame {
+        display: none;
+        position: absolute;
+        inset: 4%;
+        border: 1px solid rgba(255, 255, 255, .55);
+        border-radius: 16px;
+        pointer-events: none
+      }
+
+      .post .top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        position: relative;
+        z-index: 1
+      }
+
+      .post .logo-box {
+        width: 58px;
+        height: 58px;
+        border-radius: 14px;
+        background: rgba(255, 255, 255, .2) center/contain no-repeat;
+        display: grid;
+        place-items: center;
+        font-size: .66rem;
+        font-weight: 700;
+        text-align: center;
+        overflow: hidden;
+        flex: 0 0 auto
+      }
+
+      .post .biz {
+        font-size: .8rem;
+        font-weight: 600;
+        text-align: right;
+        position: relative;
+        z-index: 1
+      }
+
+      .post .mid {
+        margin-top: auto;
+        position: relative;
+        z-index: 1
+      }
+
+      .post .big-emoji {
+        font-size: clamp(2.6rem, 7vw, 4rem);
+        line-height: 1
+      }
+
+      .post h3 {
+        font-size: clamp(1.5rem, 4.2vw, 2.3rem);
+        margin: 8px 0 6px;
+        word-break: break-word
+      }
+
+      .post .tag {
+        font-size: .82rem;
+        opacity: .92
+      }
+
+      .post .foot {
+        margin-top: auto;
+        position: relative;
+        z-index: 1;
+        font-size: .74rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 14px;
+        border-top: 1px solid rgba(255, 255, 255, .35);
+        padding-top: 12px
+      }
+
+      /* Style: Bold */
+      .post.style-bold h3 {
+        font-family: 'Poppins', sans-serif;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: -.02em
+      }
+
+      .post.style-bold .mid {
+        background: rgba(0, 0, 0, .25);
+        padding: 16px;
+        border-radius: 14px
+      }
+
+      /* Style: Elegant */
+      .post.style-elegant .frame {
+        display: block
+      }
+
+      .post.style-elegant h3 {
+        font-style: italic;
+        text-align: center
+      }
+
+      .post.style-elegant .mid {
+        text-align: center
+      }
+
+      .post.style-elegant .foot {
+        justify-content: center;
+        text-align: center
+      }
+
+      /* Style: Minimal */
+      .post.style-minimal {
+        background: #fff;
+        color: #1a1530
+      }
+
+      .post.style-minimal .banner {
+        opacity: .12
+      }
+
+      .post.style-minimal h3 {
+        color: var(--p)
+      }
+
+      .post.style-minimal .logo-box {
+        background-color: var(--p)
+      }
+
+      .post.style-minimal .foot {
+        border-top-color: rgba(0, 0, 0, .12)
+      }
+
+      .post.style-minimal .biz {
+        color: var(--p)
+      }
+
+      /* ============ ORDER ============ */
+      .order-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        align-items: start
+      }
+
+      .sum-line {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 12px 0;
+        border-bottom: 1px dashed var(--line);
+        font-size: .94rem
+      }
+
+      .sum-line span:first-child {
+        color: var(--muted)
+      }
+
+      .sum-line span:last-child {
+        text-align: right;
+        font-weight: 500
+      }
+
+      .total-box {
+        margin-top: 22px;
+        background: linear-gradient(135deg, rgba(255, 153, 51, .15), rgba(255, 61, 127, .12));
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 22px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px
+      }
+
+      .total-box strong {
+        font-family: 'Playfair Display', serif;
+        font-size: 2rem
+      }
+
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+        margin-top: 18px;
+        max-height: 220px;
+        overflow: auto
+      }
+
+      .tag-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 6px 6px 12px;
+        background: rgba(255, 255, 255, .06);
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        font-size: .8rem;
+        margin: 3px
+      }
+
+      .tag-pill button {
+        background: rgba(255, 255, 255, .1);
+        border: none;
+        color: var(--text);
+        width: 22px;
+        height: 22px;
+        border-radius: 50%;
+        cursor: pointer;
+        font-size: .9rem;
+        line-height: 1
+      }
+
+      .tag-pill button:hover {
+        background: var(--pink)
+      }
+
+      .note {
+        font-size: .82rem;
+        color: var(--muted);
+        margin-top: 14px;
+        text-align: center
+      }
+
+      /* ============ TESTIMONIALS / FAQ ============ */
+      .testi {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px
+      }
+
+      .quote {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 28px
+      }
+
+      .quote p {
+        color: var(--muted);
+        font-size: .95rem;
+        margin-bottom: 20px
+      }
+
+      .who {
+        display: flex;
+        align-items: center;
+        gap: 12px
+      }
+
+      .avatar {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: var(--grad);
+        display: grid;
+        place-items: center;
+        font-weight: 700
+      }
+
+      .who small {
+        color: var(--muted);
+        display: block;
+        font-size: .78rem
+      }
+
+      .stars {
+        color: var(--saf);
+        letter-spacing: 2px;
+        margin-bottom: 12px
+      }
+
+      .faq {
+        max-width: 820px;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 14px
+      }
+
+      details {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 20px 24px;
+        transition: .3s
+      }
+
+      details[open] {
+        border-color: rgba(255, 153, 51, .5)
+      }
+
+      summary {
+        cursor: pointer;
+        font-weight: 600;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 14px
+      }
+
+      summary::-webkit-details-marker {
+        display: none
+      }
+
+      summary::after {
+        content: "+";
+        font-size: 1.4rem;
+        color: var(--saf);
+        transition: .3s
+      }
+
+      details[open] summary::after {
+        rotate: 45deg
+      }
+
+      details p {
+        color: var(--muted);
+        margin-top: 12px;
+        font-size: .93rem
+      }
+
+      /* ============ FOOTER ============ */
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 60px 0 40px;
+        background: rgba(0, 0, 0, .2)
+      }
+
+      .foot-grid {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: 40px
+      }
+
+      .foot-grid p {
+        color: var(--muted);
+        font-size: .9rem;
+        margin-top: 10px;
+        max-width: 360px
+      }
+
+      .foot-grid h4 {
+        font-family: 'Poppins', sans-serif;
+        font-size: .95rem;
+        margin-bottom: 14px
+      }
+
+      .foot-grid a {
+        display: block;
+        color: var(--muted);
+        text-decoration: none;
+        font-size: .9rem;
+        margin-bottom: 8px
+      }
+
+      .foot-grid a:hover {
+        color: var(--text)
+      }
+
+      .copy {
+        text-align: center;
+        color: var(--muted);
+        font-size: .8rem;
+        margin-top: 50px;
+        border-top: 1px solid var(--line);
+        padding-top: 24px
+      }
+
+      /* ============ TOAST / REVEAL ============ */
+      .toast {
+        position: fixed;
+        top: 96px;
+        right: 24px;
+        z-index: 200;
+        background: var(--bg2);
+        border: 1px solid var(--saf);
+        padding: 14px 20px;
+        border-radius: 14px;
+        font-size: .9rem;
+        max-width: 360px;
+        box-shadow: 0 20px 40px -10px rgba(0, 0, 0, .6);
+        opacity: 0;
+        translate: 0 -10px;
+        transition: .35s;
+        pointer-events: none
+      }
+
+      .toast.show {
+        opacity: 1;
+        translate: 0 0
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity .8s ease, transform .8s ease
+      }
+
+      .reveal.in {
+        opacity: 1;
+        transform: none
+      }
+
+      /* ============ RESPONSIVE ============ */
+      @media (max-width:1000px) {
+        .hero .container {
+          grid-template-columns: 1fr;
+          text-align: center
+        }
+
+        .hero p.lead {
+          margin: auto
+        }
+
+        .cta,
+        .trust {
+          justify-content: center
+        }
+
+        .visual {
+          max-width: 400px;
+          margin: 20px auto 0
+        }
+
+        .plan-grid {
+          grid-template-columns: 1fr;
+          max-width: 480px;
+          margin: auto
+        }
+
+        .brand-grid,
+        .order-grid {
+          grid-template-columns: 1fr
+        }
+
+        .preview-wrap {
+          position: static;
+          max-width: 420px;
+          margin: auto;
+          width: 100%
+        }
+
+        .stats {
+          grid-template-columns: repeat(2, 1fr)
+        }
+
+        .steps {
+          grid-template-columns: 1fr 1fr
+        }
+
+        .testi {
+          grid-template-columns: 1fr
+        }
+
+        .foot-grid {
+          grid-template-columns: 1fr 1fr
+        }
+      }
+
+      @media (max-width:820px) {
+        .menu {
+          position: fixed;
+          top: 0;
+          right: -100%;
+          height: 100vh;
+          width: 72%;
+          background: var(--bg2);
+          flex-direction: column;
+          padding: 110px 32px;
+          transition: right .4s ease;
+          gap: 26px;
+          border-left: 1px solid var(--line)
+        }
+
+        .menu.open {
+          right: 0
+        }
+
+        .menu a {
+          font-size: 1.1rem;
+          color: var(--text)
+        }
+
+        .burger {
+          display: block
+        }
+
+        .nav-right .btn {
+          display: none
+        }
+      }
+
+      @media (max-width:560px) {
+        section {
+          padding: 72px 0
+        }
+
+        .stats {
+          margin-top: -20px
+        }
+
+        .row {
+          grid-template-columns: 1fr
+        }
+
+        .style-opts {
+          grid-template-columns: 1fr 1fr 1fr
+        }
+
+        .grid {
+          grid-template-columns: 1fr 1fr;
+          gap: 12px
+        }
+
+        .fcard {
+          padding: 16px 14px 14px 18px;
+          min-height: 132px
+        }
+
+        .fcard h4 {
+          font-size: .9rem
+        }
+
+        .dock {
+          padding: 8px 8px 8px 14px;
+          gap: 8px
+        }
+
+        .dock-count {
+          width: 36px;
+          height: 36px
+        }
+
+        .dock .btn {
+          padding: 12px 16px;
+          font-size: .85rem
+        }
+
+        .steps {
+          grid-template-columns: 1fr
+        }
+
+        .panel {
+          padding: 24px 20px
+        }
+
+        .foot-grid {
+          grid-template-columns: 1fr
+        }
+
+        .total-box strong {
+          font-size: 1.6rem
+        }
+
+        .toast {
+          left: 16px;
+          right: 16px;
+          max-width: none;
+          top: 80px
+        }
+
+        .post-mock {
+          padding: 14px
+        }
+      }
+
+      @media (prefers-reduced-motion:reduce) {
+        * {
+          animation: none !important;
+          transition: none !important;
+          scroll-behavior: auto !important
+        }
+
+        .reveal {
+          opacity: 1;
+          transform: none
+        }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ================= NAV ================= -->
+    <header class="nav" id="nav">
+      <div class="container">
+        <a href="#top" class="logo">🪔 Festive<span>Frame</span></a>
+        <nav class="menu" id="menu">
+          <a href="#plans">Plans</a>
+          <a href="#festivals">Festivals</a>
+          <a href="#brand">Brand Kit</a>
+          <a href="#order">Order</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="nav-right">
+          <a href="#plans" class="btn btn-primary btn-sm">Get Started</a>
+          <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+
+      <!-- ================= HERO ================= -->
+      <section class="hero">
+        <div class="container">
+          <div>
+            <span class="pill">✨ <span data-total>160+</span> festivals &amp; events · India + Global</span>
+            <h1>Festival posts ready for <span class="grad-text">your brand</span>.</h1>
+            <p class="lead">Pick the festivals and events you need, add your logo, banner and contact details, and we deliver ready-to-post social media images in your branding. No design skills needed.</p>
+            <div class="cta">
+              <a href="#plans" class="btn btn-primary">Choose a Plan →</a>
+              <a href="#festivals" class="btn btn-ghost">Explore Festivals</a>
+            </div>
+            <div class="trust">
+              <span>✔ Instagram, Facebook &amp; WhatsApp sizes</span>
+              <span>✔ Your logo &amp; banner added</span>
+              <span>✔ Editable files</span>
+            </div>
+          </div>
+
+          <div class="visual" aria-hidden="true">
+            <div class="post-mock pm1">
+              <div class="pm-top"><span class="pm-logo">LOGO</span><span>@yourbrand</span></div>
+              <div>
+                <div class="pm-emoji">🪔</div>
+                <h3>Happy Diwali</h3>
+                <p>Shubh Deepawali from all of us</p>
+              </div>
+              <div class="pm-foot">Your Business · +91 98765 43210</div>
+            </div>
+            <div class="post-mock pm2">
+              <div class="pm-top"><span class="pm-logo">LOGO</span><span>Grand Opening</span></div>
+              <div>
+                <div class="pm-emoji">🎉</div>
+                <h3>Now Open!</h3>
+                <p>Visit us this weekend</p>
+              </div>
+              <div class="pm-foot">Your Store · Mon–Sun 10am–9pm</div>
+            </div>
+            <div class="post-mock pm3">
+              <div class="pm-top"><span class="pm-logo">LOGO</span><span>Christmas</span></div>
+              <div>
+                <div class="pm-emoji">🎄</div>
+                <h3>Merry Christmas</h3>
+                <p>Special offers for our customers</p>
+              </div>
+              <div class="pm-foot">Your Brand · yourwebsite.com</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= STATS & HOW IT WORKS ================= -->
+      <section style="padding-top:0">
+        <div class="container">
+          <div class="stats reveal">
+            <div class="stat"><b data-total>160+</b><span>Festivals &amp; events</span></div>
+            <div class="stat"><b>5</b><span>Categories</span></div>
+            <div class="stat"><b>3</b><span>Flexible plans</span></div>
+            <div class="stat"><b>24h</b><span>Typical delivery</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section style="padding-top:20px">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">How it works</span>
+            <h2>From festival to finished post in four steps</h2>
+            <p>Simple enough for any shop owner, fast enough for busy social media teams.</p>
+          </div>
+          <div class="steps">
+            <div class="step reveal">
+              <div class="num">1</div>
+              <h3>Choose a plan</h3>
+              <p>Pick Starter, Growth or Pro based on how many posts you need each month.</p>
+            </div>
+            <div class="step reveal">
+              <div class="num">2</div>
+              <h3>Add your brand kit</h3>
+              <p>Upload your logo, banner, colors and contact details once. We reuse them everywhere.</p>
+            </div>
+            <div class="step reveal">
+              <div class="num">3</div>
+              <h3>Select festivals &amp; events</h3>
+              <p>Browse 160+ Indian, regional, international and business occasions.</p>
+            </div>
+            <div class="step reveal">
+              <div class="num">4</div>
+              <h3>Post on every platform</h3>
+              <p>Receive ready-to-post images for feed, story and banner sizes.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PLANS ================= -->
+      <section id="plans">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Pricing</span>
+            <h2>Plans built for every business</h2>
+            <p>Click a plan to select it. You can change it anytime before you place your order.</p>
+          </div>
+
+          <div class="plan-grid" id="planGrid">
+            <article class="plan reveal" data-plan="starter" tabindex="0">
+              <h3>Starter</h3>
+              <p class="tagline">For solo shops, freelancers and local stores</p>
+              <div class="price">₹999<small> /month</small></div>
+              <ul class="feat">
+                <li>10 festival &amp; event images / month</li>
+                <li>1 brand kit (logo, banner, contacts)</li>
+                <li>Post (1:1) &amp; Story (9:16) sizes</li>
+                <li>Logo, contact &amp; banner overlay</li>
+                <li>Standard delivery</li>
+                <li>Email &amp; WhatsApp support</li>
+              </ul>
+              <button class="btn btn-ghost btn-block plan-btn">Select Starter</button>
+            </article>
+
+            <article class="plan reveal" data-plan="growth" tabindex="0">
+              <div class="badge">⭐ Most Popular</div>
+              <h3>Growth</h3>
+              <p class="tagline">For growing brands posting consistently</p>
+              <div class="price">₹2,499<small> /month</small></div>
+              <ul class="feat">
+                <li>40 festival &amp; event images / month</li>
+                <li>3 brand kits (for multiple outlets)</li>
+                <li>Post, Story &amp; Banner (16:9) sizes</li>
+                <li>Editable Canva / PSD files</li>
+                <li>Priority delivery</li>
+                <li>Festival alerts 7 days in advance</li>
+              </ul>
+              <button class="btn btn-ghost btn-block plan-btn">Select Growth</button>
+            </article>
+
+            <article class="plan reveal" data-plan="pro" tabindex="0">
+              <h3>Pro</h3>
+              <p class="tagline">For agencies, chains and large brands</p>
+              <div class="price">₹4,999<small> /month</small></div>
+              <ul class="feat">
+                <li>Unlimited access to all 160+ events</li>
+                <li>10 brand kits</li>
+                <li>All formats incl. Reels covers</li>
+                <li>Custom festival design on request</li>
+                <li>Dedicated account manager</li>
+                <li>Fastest delivery window</li>
+              </ul>
+              <button class="btn btn-ghost btn-block plan-btn">Select Pro</button>
+            </article>
+          </div>
+          <p class="plan-note">Need extra images on Starter or Growth? Add them for just ₹49 each. Prices exclude GST.</p>
+        </div>
+      </section>
+
+      <!-- ================= FESTIVAL EXPLORER ================= -->
+      <section id="festivals" style="padding-bottom:70px">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Festival library</span>
+            <h2>Pick every festival &amp; event you need</h2>
+            <p>From Diwali and Eid to Black Friday and Mother's Day. Tap any card to add it to your order.</p>
+          </div>
+
+          <div class="toolbar reveal">
+            <div class="search-row">
+              <label class="search">
+                <span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search festivals</span>
+                <input id="search" type="search" placeholder="Search festival or event…" autocomplete="off">
+              </label>
+              <select class="sort" id="sort" aria-label="Sort festivals">
+                <option value="popular">Sort: Default</option>
+                <option value="month">Sort: Upcoming first</option>
+                <option value="az">Sort: A–Z</option>
+              </select>
+            </div>
+            <div class="chips" id="chips" role="tablist"></div>
+          </div>
+
+          <div id="count"></div>
+          <div class="grid" id="grid"></div>
+        </div>
+      </section>
+
+      <!-- ================= BRAND KIT ================= -->
+      <section id="brand" style="padding-top:20px">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Brand kit</span>
+            <h2>Your branding on every post</h2>
+            <p>Fill this once. Your logo, banner and contact details are added to every festival image you order.</p>
+          </div>
+
+          <div class="brand-grid">
+            <div class="panel reveal">
+              <h3>Business details</h3>
+              <p>Fields marked <span class="req">*</span> are required.</p>
+
+              <div class="row">
+                <div class="field"><label for="bName">Business name <span class="req">*</span></label><input id="bName" placeholder="e.g. Sharma Sweets" maxlength="40"></div>
+                <div class="field"><label for="bPhone">Phone / WhatsApp <span class="req">*</span></label><input id="bPhone" placeholder="+91 98765 43210" maxlength="20"></div>
+              </div>
+              <div class="field"><label for="bTagline">Tagline</label><input id="bTagline" placeholder="e.g. Sweetness in every bite" maxlength="60"></div>
+              <div class="row">
+                <div class="field"><label for="bEmail">Email</label><input id="bEmail" type="email" placeholder="hello@yourbrand.com"></div>
+                <div class="field"><label for="bWeb">Website</label><input id="bWeb" placeholder="www.yourbrand.com"></div>
+              </div>
+              <div class="row">
+                <div class="field"><label for="bInsta">Instagram handle</label><input id="bInsta" placeholder="@yourbrand"></div>
+                <div class="field"><label for="bAddress">City / Address</label><input id="bAddress" placeholder="Pune, Maharashtra"></div>
+              </div>
+
+              <div class="row">
+                <div class="field">
+                  <span class="lbl">Logo</span>
+                  <label class="upload">
+                    <input type="file" id="logoIn" accept="image/png,image/jpeg,image/svg+xml,image/webp" aria-label="Upload logo">
+                    <span class="up-text" id="logoText">+ Upload logo (PNG/JPG, max 3MB)</span>
+                  </label>
+                </div>
+                <div class="field">
+                  <span class="lbl">Banner (optional)</span>
+                  <label class="upload">
+                    <input type="file" id="bannerIn" accept="image/png,image/jpeg,image/webp" aria-label="Upload banner">
+                    <span class="up-text" id="bannerText">+ Upload banner (PNG/JPG, max 3MB)</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="field">
+                <span class="lbl">Brand colors</span>
+                <div class="colors">
+                  <label>Primary <input type="color" id="bPrimary" value="#ff9933"></label>
+                  <label>Secondary <input type="color" id="bSecond" value="#ff3d7f"></label>
+                </div>
+              </div>
+
+              <div class="field">
+                <span class="lbl">Post design style</span>
+                <div class="style-opts">
+                  <label class="opt"><input type="radio" name="style" value="minimal">Minimal<small>Clean &amp; light</small></label>
+                  <label class="opt"><input type="radio" name="style" value="bold" checked>Bold<small>Loud &amp; festive</small></label>
+                  <label class="opt"><input type="radio" name="style" value="elegant">Elegant<small>Classy frame</small></label>
+                </div>
+              </div>
+            </div>
+
+            <div class="preview-wrap reveal">
+              <span class="lbl">Live preview</span>
+              <div class="field" style="margin-bottom:16px">
+                <select id="pFest" aria-label="Choose festival to preview"></select>
+              </div>
+              <div class="post style-bold" id="post" style="--p:#ff9933;--s:#ff3d7f">
+                <div class="banner" id="pBanner"></div>
+                <div class="frame"></div>
+                <div class="top">
+                  <div class="logo-box" id="pLogo">LOGO</div>
+                  <div class="biz" id="pBiz">Your Business Name</div>
+                </div>
+                <div class="mid">
+                  <div class="big-emoji" id="pEmoji">🪔</div>
+                  <h3 id="pTitle">Diwali</h3>
+                  <div class="tag" id="pTag">Your tagline goes here</div>
+                </div>
+                <div class="foot" id="pContact"></div>
+              </div>
+              <p class="muted" style="margin-top:14px;text-align:center">Preview only. Final images are delivered in your chosen plan's sizes.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ORDER ================= -->
+      <section id="order">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Your order</span>
+            <h2>Review &amp; place your order</h2>
+            <p>Confirm your plan and festivals. We will send payment details and start your designs right away.</p>
+          </div>
+
+          <div class="order-grid">
+            <div class="panel reveal">
+              <h3>Order summary</h3>
+              <p>Live summary of your selection.</p>
+              <div class="sum-line"><span>Plan</span><span id="sumPlan">—</span></div>
+              <div class="sum-line"><span>Festivals &amp; events</span><span id="sumCount">0</span></div>
+              <div class="sum-line"><span>Extra images</span><span id="sumExtra">None</span></div>
+              <div class="sum-line"><span>Brand kit</span><span id="sumBrand">Not added</span></div>
+              <div class="total-box">
+                <span>Total</span>
+                <strong id="sumTotal">₹0</strong>
+              </div>
+              <div class="tags" id="sumList"></div>
+            </div>
+
+            <div class="panel reveal">
+              <h3>Your details</h3>
+              <p>We will confirm your order on WhatsApp.</p>
+              <div class="field"><label for="cName">Your name <span class="req">*</span></label><input id="cName" placeholder="Full name" autocomplete="name"></div>
+              <div class="field"><label for="cCity">City</label><input id="cCity" placeholder="City" autocomplete="address-level2"></div>
+              <div class="field"><label for="cNote">Special instructions</label><textarea id="cNote" placeholder="e.g. Use our Diwali offer on every post, post in Hindi and English…"></textarea></div>
+              <button class="btn btn-primary btn-block" id="orderBtn">💬 Send Order on WhatsApp</button>
+              <p class="note">After sending, share your logo and banner files in the same chat.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TESTIMONIALS ================= -->
+      <section>
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Loved by businesses</span>
+            <h2>Our clients post with confidence</h2>
+          </div>
+          <!-- Replace these with real client testimonials before launch -->
+          <div class="testi">
+            <div class="quote reveal">
+              <div class="stars">★★★★★</div>
+              <p>"We used to scramble for Diwali designs every year. Now we pick the festivals, and our logo is already on everything. Huge time saver."</p>
+              <div class="who">
+                <div class="avatar">R</div>
+                <div>Rahul M.<small>Sweet shop owner, Pune</small></div>
+              </div>
+            </div>
+            <div class="quote reveal">
+              <div class="stars">★★★★★</div>
+              <p>"The Growth plan covers all our Instagram and WhatsApp status needs. Our engagement on festival posts doubled within two months."</p>
+              <div class="who">
+                <div class="avatar">P</div>
+                <div>Priya S.<small>Boutique owner, Jaipur</small></div>
+              </div>
+            </div>
+            <div class="quote reveal">
+              <div class="stars">★★★★★</div>
+              <p>"We manage 6 outlets from one brand kit each. Pro plan is worth every rupee. Quick turnaround and very professional work."</p>
+              <div class="who">
+                <div class="avatar">A</div>
+                <div>Amit K.<small>Restaurant chain, Bengaluru</small></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FAQ ================= -->
+      <section id="faq">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">FAQ</span>
+            <h2>Questions? We have answers</h2>
+          </div>
+          <div class="faq reveal">
+            <details open>
+              <summary>What is included in a festival image?</summary>
+              <p>Each image is designed for the festival or event you choose, and includes your logo, banner, business name, tagline and contact details in your selected brand style.</p>
+            </details>
+            <details>
+              <summary>Which sizes do you deliver?</summary>
+              <p>Starter gives Post (1:1) and Story (9:16). Growth adds Banner (16:9) and editable Canva/PSD files. Pro includes every format, including Reels covers.</p>
+            </details>
+            <details>
+              <summary>Can I choose festivals from other countries?</summary>
+              <p>Yes. The library includes Indian, regional, international and business occasions. You can request a custom festival or event that is not listed.</p>
+            </details>
+            <details>
+              <summary>What if I need more images than my plan includes?</summary>
+              <p>On Starter and Growth, extra images cost ₹49 each. The summary updates automatically. Pro gives unlimited access to all events.</p>
+            </details>
+            <details>
+              <summary>How long does delivery take?</summary>
+              <p>Most orders are delivered within 24 hours. Festival rush periods (like Diwali) may take slightly longer, so we recommend ordering 7 days in advance.</p>
+            </details>
+            <details>
+              <summary>Can I change my plan or brand details later?</summary>
+              <p>Yes. Message us on WhatsApp at any time to upgrade your plan or update your logo, banner, or contact details.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <div class="container">
+        <div class="foot-grid">
+          <div>
+            <a href="#top" class="logo">🪔 Festive<span>Frame</span></a>
+            <p>Ready-to-post festival and event images for Indian and global businesses, styled with your brand.</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <a href="#plans">Plans</a>
+            <a href="#festivals">Festival Library</a>
+            <a href="#brand">Brand Kit</a>
+            <a href="#faq">FAQ</a>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <a href="https://wa.me/919999999999" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="mailto:hello@festiveframe.com">hello@festiveframe.com</a>
+            <a href="#order">Place an order</a>
+          </div>
+        </div>
+        <div class="copy">© <span id="year"></span> FestiveFrame. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <!-- Bottom selection dock (mobile-friendly) -->
+    <div class="dock" id="dock" role="status" aria-live="polite">
+      <div class="dock-info">
+        <div class="dock-count" id="dockCount">0</div>
+        <div>
+          <strong id="dockTotal">₹0</strong>
+          <small id="dockText">Select festivals to continue</small>
+        </div>
+      </div>
+      <a href="#order" class="btn btn-primary btn-sm">Review Order →</a>
+    </div>
+
+    <div class="toast" id="toast" role="alert"></div>
+
+    <script>
+      /* ==========================================================
+   CONFIG — change these to your business details
+   ========================================================== */
+      const WA_NUMBER = '919999999999'; // WhatsApp number with country code, no +
+      const EXTRA_FEE = 49; // ₹ per extra image on Starter / Growth
+      const PLANS = {
+        starter: {
+          name: 'Starter',
+          price: 999,
+          limit: 10
+        },
+        growth: {
+          name: 'Growth',
+          price: 2499,
+          limit: 40
+        },
+        pro: {
+          name: 'Pro',
+          price: 4999,
+          limit: Infinity
+        }
+      };
+      /* ==========================================================
+         FESTIVAL & EVENT LIBRARY  [name, month (1-12), emoji]
+         Edit, add or remove entries freely.
+         ========================================================== */
+      const RAW = {
+        indian: [
+          ["Makar Sankranti", 1, "🪁"],
+          ["Republic Day", 1, "🇮🇳"],
+          ["Lohri", 1, "🔥"],
+          ["Basant Panchami", 2, "🌼"],
+          ["Maha Shivratri", 2, "🔱"],
+          ["Holi", 3, "🎨"],
+          ["Chaitra Navratri", 3, "🪷"],
+          ["Eid-ul-Fitr", 3, "🌙"],
+          ["Ram Navami", 4, "🏹"],
+          ["Hanuman Jayanti", 4, "🙏"],
+          ["Akshaya Tritiya", 4, "🪙"],
+          ["Mahavir Jayanti", 4, "🕊️"],
+          ["Ambedkar Jayanti", 4, "📘"],
+          ["Buddha Purnima", 5, "☸️"],
+          ["Eid-ul-Adha", 6, "🐑"],
+          ["Muharram", 6, "🕯️"],
+          ["Ganga Dussehra", 6, "🌊"],
+          ["Vat Savitri", 6, "🌳"],
+          ["Guru Purnima", 7, "📿"],
+          ["Rath Yatra", 7, "🛕"],
+          ["Hariyali Teej", 8, "💚"],
+          ["Nag Panchami", 8, "🐍"],
+          ["Raksha Bandhan", 8, "🧵"],
+          ["Janmashtami", 8, "🦚"],
+          ["Independence Day", 8, "🇮🇳"],
+          ["Varalakshmi Vratam", 8, "🪷"],
+          ["Parsi New Year", 8, "🔥"],
+          ["Ganesh Chaturthi", 9, "🐘"],
+          ["Milad-un-Nabi", 9, "🌙"],
+          ["Navratri", 10, "🔱"],
+          ["Dussehra", 10, "🏹"],
+          ["Sharad Purnima", 10, "🌕"],
+          ["Gandhi Jayanti", 10, "🕊️"],
+          ["Karva Chauth", 10, "🌕"],
+          ["Dhanteras", 10, "🪙"],
+          ["Diwali", 10, "🪔"],
+          ["Govardhan Puja", 11, "⛰️"],
+          ["Bhai Dooj", 11, "👫"],
+          ["Guru Nanak Jayanti", 11, "🙏"],
+          ["Tulsi Vivah", 11, "🌿"]
+        ],
+        regional: [
+          ["Pongal", 1, "🌾"],
+          ["Magh Mela", 1, "🛕"],
+          ["Losar", 2, "🏔️"],
+          ["Goa Carnival", 2, "🎭"],
+          ["Sarhul", 3, "🌸"],
+          ["Gudi Padwa", 3, "🚩"],
+          ["Ugadi", 3, "🌿"],
+          ["Bihu", 4, "🥁"],
+          ["Baisakhi", 4, "🌾"],
+          ["Vishu", 4, "🌼"],
+          ["Gangaur", 4, "💃"],
+          ["Thrissur Pooram", 4, "🐘"],
+          ["Hareli", 7, "🌱"],
+          ["Bonalu", 7, "🪔"],
+          ["Pola", 8, "🐂"],
+          ["Nehru Trophy Boat Race", 8, "🚣"],
+          ["Onam", 9, "🌺"],
+          ["Nuakhai", 9, "🌾"],
+          ["Bathukamma", 10, "🌸"],
+          ["Mysuru Dasara", 10, "👑"],
+          ["Kali Puja", 10, "🪔"],
+          ["Chhath Puja", 11, "🌅"],
+          ["Wangala", 11, "🥁"],
+          ["Pushkar Fair", 11, "🐪"],
+          ["Kambala", 11, "🐃"],
+          ["Karthigai Deepam", 12, "🪔"],
+          ["Hornbill Festival", 12, "🦅"]
+        ],
+        global: [
+          ["New Year's Day", 1, "🎆"],
+          ["Australia Day", 1, "🇦🇺"],
+          ["Chinese New Year", 2, "🐉"],
+          ["Vietnamese Tết", 2, "🧧"],
+          ["Valentine's Day", 2, "❤️"],
+          ["Carnival", 2, "🎉"],
+          ["Women's Day", 3, "💜"],
+          ["St. Patrick's Day", 3, "☘️"],
+          ["Nowruz", 3, "🌱"],
+          ["Pi Day", 3, "🥧"],
+          ["World Water Day", 3, "💧"],
+          ["Cherry Blossom Season", 3, "🌸"],
+          ["Easter", 4, "🐣"],
+          ["Earth Day", 4, "🌍"],
+          ["Songkran", 4, "💦"],
+          ["World Health Day", 4, "🩺"],
+          ["Japan Golden Week", 4, "🎏"],
+          ["World Book Day", 4, "📚"],
+          ["Cinco de Mayo", 5, "🇲🇽"],
+          ["Mother's Day", 5, "💐"],
+          ["Memorial Day", 5, "🎗️"],
+          ["International Workers' Day", 5, "⚒️"],
+          ["World Environment Day", 6, "🌱"],
+          ["International Yoga Day", 6, "🧘"],
+          ["Father's Day", 6, "👔"],
+          ["Pride Month", 6, "🏳️‍🌈"],
+          ["Juneteenth", 6, "✊"],
+          ["Dragon Boat Festival", 6, "🐲"],
+          ["Canada Day", 7, "🍁"],
+          ["Bastille Day", 7, "🇫🇷"],
+          ["US Independence Day", 7, "🎆"],
+          ["Friendship Day", 8, "🤝"],
+          ["World Photography Day", 8, "📷"],
+          ["Oktoberfest", 9, "🍺"],
+          ["Mid-Autumn Festival", 9, "🥮"],
+          ["International Day of Peace", 9, "🕊️"],
+          ["Halloween", 10, "🎃"],
+          ["Día de los Muertos", 11, "💀"],
+          ["Thanksgiving", 11, "🦃"],
+          ["Black Friday", 11, "🛍️"],
+          ["Cyber Monday", 11, "💻"],
+          ["Veterans Day", 11, "🎖️"],
+          ["Hanukkah", 12, "🕎"],
+          ["Kwanzaa", 12, "🕯️"],
+          ["Christmas", 12, "🎄"],
+          ["Boxing Day", 12, "🎁"],
+          ["New Year's Eve", 12, "🥂"]
+        ],
+        business: [
+          ["Mega Sale", 1, "🛒"],
+          ["Flash Sale", 1, "⚡"],
+          ["Clearance Sale", 1, "🏷️"],
+          ["Republic Day Sale", 1, "🇮🇳"],
+          ["Festival Bonanza", 1, "✨"],
+          ["Grand Opening", 1, "🎉"],
+          ["Store Launch", 1, "🏬"],
+          ["Product Launch", 1, "🚀"],
+          ["Membership Drive", 1, "🎫"],
+          ["Referral Bonus", 1, "🤝"],
+          ["Cashback Carnival", 1, "💰"],
+          ["Lucky Draw", 1, "🎰"],
+          ["Free Delivery Week", 1, "🚚"],
+          ["Weekend Special", 1, "📅"],
+          ["End of Season Sale", 2, "🏷️"],
+          ["Customer Appreciation Day", 2, "💌"],
+          ["Holi Sale", 3, "🎨"],
+          ["Summer Sale", 5, "☀️"],
+          ["Back to School", 6, "🎒"],
+          ["Eid Special Offer", 6, "🎁"],
+          ["Monsoon Sale", 7, "☔"],
+          ["Independence Day Sale", 8, "🇮🇳"],
+          ["Anniversary Sale", 9, "🎊"],
+          ["Navratri Offer", 10, "🎟️"],
+          ["Diwali Sale", 10, "🪔"],
+          ["Festive Combo Offer", 10, "🎁"],
+          ["Wedding Season Sale", 11, "💍"],
+          ["Winter Sale", 12, "❄️"]
+        ],
+        occasion: [
+          ["Birthday", 1, "🎂"],
+          ["Anniversary", 1, "💑"],
+          ["Wedding Wishes", 1, "💒"],
+          ["Engagement", 1, "💍"],
+          ["Baby Shower", 1, "👶"],
+          ["Good Morning", 1, "☀️"],
+          ["Good Night", 1, "🌙"],
+          ["Monday Motivation", 1, "💪"],
+          ["Friday Vibes", 1, "🎶"],
+          ["Weekend Vibes", 1, "🌴"],
+          ["Housewarming", 1, "🏡"],
+          ["Thank You", 1, "🙏"],
+          ["Get Well Soon", 1, "💐"],
+          ["Congratulations", 1, "🎉"],
+          ["National Youth Day", 1, "🏃"],
+          ["Shop Anniversary", 1, "🏪"],
+          ["Nurses Day", 5, "👩‍⚕️"],
+          ["Summer Vibes", 5, "🕶️"],
+          ["Doctors' Day", 7, "🩺"],
+          ["Monsoon Greetings", 7, "🌧️"],
+          ["National Sports Day", 8, "🏅"],
+          ["Teachers' Day", 9, "📚"],
+          ["Engineers' Day", 9, "⚙️"],
+          ["Children's Day", 11, "🧸"],
+          ["Winter Greetings", 12, "⛄"]
+        ]
+      };
+      const CAT_LABEL = {
+        indian: 'Indian',
+        regional: 'Regional',
+        global: 'International',
+        business: 'Business',
+        occasion: 'Occasions'
+      };
+      const CAT_COLOR = {
+        indian: '#ff9933',
+        regional: '#22c55e',
+        global: '#6366f1',
+        business: '#f59e0b',
+        occasion: '#0ea5e9'
+      };
+      const MONTHS = ['', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      const FESTS = Object.entries(RAW)
+        .flatMap(([c, list]) => list.map(([n, m, e]) => ({
+          n,
+          m,
+          e,
+          c
+        })))
+        .map((f, i) => ({
+          ...f,
+          id: i
+        }));
+      /* ==========================================================
+         STATE & HELPERS
+         ========================================================== */
+      const state = {
+        plan: 'growth',
+        picked: new Set(),
+        cat: 'all',
+        q: '',
+        sort: 'popular',
+        logo: '',
+        banner: ''
+      };
+      const $ = s => document.querySelector(s);
+      const $$ = s => [...document.querySelectorAll(s)];
+      const fmt = n => '₹' + n.toLocaleString('en-IN');
+      const esc = s => String(s).replace(/[&<>"']/g, c => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;'
+      } [c]));
+
+      function toast(msg) {
+        const t = $('#toast');
+        t.textContent = msg;
+        t.classList.add('show');
+        clearTimeout(t._timer);
+        t._timer = setTimeout(() => t.classList.remove('show'), 2800);
+      }
+
+      function calc() {
+        const p = PLANS[state.plan];
+        const count = state.picked.size;
+        const extra = p.limit === Infinity ? 0 : Math.max(0, count - p.limit);
+        const total = p.price + extra * EXTRA_FEE;
+        return {
+          p,
+          count,
+          extra,
+          total
+        };
+      }
+      /* ==========================================================
+         RENDERING
+         ========================================================== */
+      function renderChips() {
+        const all = [
+          ['all', 'All']
+        ].concat(Object.entries(CAT_LABEL));
+        $('#chips').innerHTML = all.map(([k, v]) =>
+          `<button class="chip ${state.cat===k?'active':''}" data-cat="${k}" role="tab" aria-selected="${state.cat===k}">${v}</button>`
+        ).join('');
+      }
+
+      function renderGrid() {
+        let list = FESTS.filter(f =>
+          (state.cat === 'all' || f.c === state.cat) &&
+          f.n.toLowerCase().includes(state.q)
+        );
+        if (state.sort === 'az') list.sort((a, b) => a.n.localeCompare(b.n));
+        if (state.sort === 'month') {
+          const cur = new Date().getMonth() + 1;
+          const dist = m => (m - cur + 12) % 12;
+          list.sort((a, b) => dist(a.m) - dist(b.m));
+        }
+        $('#count').textContent = `Showing ${list.length} of ${FESTS.length} festivals & events`;
+        $('#grid').innerHTML = list.map(f => {
+          const on = state.picked.has(f.id);
+          return `
+    <button class="fcard ${on?'sel':''}" data-id="${f.id}" style="--c:${CAT_COLOR[f.c]}" aria-pressed="${on}">
+      <span class="tick">${on?'✓':'+'}</span>
+      <div class="em">${f.e}</div>
+      <h4>${esc(f.n)}</h4>
+      <div class="meta"><span>${CAT_LABEL[f.c]}</span><span>${MONTHS[f.m]}</span></div>
+    </button>`;
+        }).join('') || `<p class="empty">No festival found. Try a different keyword.</p>`;
+      }
+
+      function renderPlans() {
+        $$('.plan').forEach(el => {
+          const on = el.dataset.plan === state.plan;
+          el.classList.toggle('active', on);
+          el.setAttribute('aria-pressed', on);
+          el.querySelector('.plan-btn').textContent = on ? `Selected ✓` : `Select ${PLANS[el.dataset.plan].name}`;
+          el.querySelector('.plan-btn').className = `btn btn-block plan-btn ${on ? 'btn-primary' : 'btn-ghost'}`;
+        });
+      }
+
+      function updateDock() {
+        const {
+          p,
+          count,
+          extra,
+          total
+        } = calc();
+        $('#dock').classList.toggle('show', count > 0);
+        $('#dockCount').textContent = count;
+        $('#dockTotal').textContent = fmt(total) + (state.plan ? ' total' : '');
+        $('#dockText').textContent = `${p.name} · ` + (extra ?
+          `${extra} extra images (+${fmt(extra*EXTRA_FEE)})` :
+          (p.limit === Infinity ? 'Unlimited access' : `${count}/${p.limit} images included`));
+      }
+
+      function renderSummary() {
+        const {
+          p,
+          count,
+          extra,
+          total
+        } = calc();
+        $('#sumPlan').textContent = `${p.name} · ${fmt(p.price)}/mo`;
+        $('#sumCount').textContent = `${count} selected`;
+        $('#sumExtra').textContent = extra ? `${extra} × ${fmt(EXTRA_FEE)} = ${fmt(extra*EXTRA_FEE)}` : 'None';
+        $('#sumBrand').textContent = $('#bName').value.trim() || 'Not added yet';
+        $('#sumTotal').textContent = fmt(total) + '/mo';
+        $('#sumList').innerHTML = [...state.picked].map(id => {
+          const f = FESTS[id];
+          return `<span class="tag-pill">${f.e} ${esc(f.n)}<button data-rm="${id}" aria-label="Remove ${esc(f.n)}">×</button></span>`;
+        }).join('') || `<p class="muted">No festivals selected yet. Pick some from the library above.</p>`;
+      }
+
+      function refreshPreviewOptions() {
+        const list = state.picked.size ? [...state.picked] : [FESTS.find(f => f.n === 'Diwali').id];
+        const sel = $('#pFest');
+        const prev = sel.value;
+        sel.innerHTML = list.map(id => `<option value="${id}">${FESTS[id].e} ${esc(FESTS[id].n)}</option>`).join('');
+        if (list.map(String).includes(prev)) sel.value = prev;
+        renderPreview();
+      }
+
+      function renderAll() {
+        renderGrid();
+        updateDock();
+        renderSummary();
+        refreshPreviewOptions();
+      }
+      /* ==========================================================
+         BRAND PREVIEW
+         ========================================================== */
+      function renderPreview() {
+        const post = $('#post');
+        const v = id => $('#' + id).value.trim();
+        const style = document.querySelector('input[name="style"]:checked').value;
+        post.className = `post style-${style}`;
+        post.style.setProperty('--p', $('#bPrimary').value);
+        post.style.setProperty('--s', $('#bSecond').value);
+        $('#pBanner').style.backgroundImage = state.banner ? `url("${state.banner}")` : 'none';
+        const logo = $('#pLogo');
+        logo.style.backgroundImage = state.logo ? `url("${state.logo}")` : 'none';
+        logo.textContent = state.logo ? '' : (v('bName') || 'LOGO').slice(0, 8);
+        const f = FESTS[+$('#pFest').value] || FESTS[0];
+        $('#pEmoji').textContent = f.e;
+        $('#pTitle').textContent = f.n;
+        $('#pBiz').textContent = v('bName') || 'Your Business Name';
+        $('#pTag').textContent = v('bTagline') || 'Your tagline goes here';
+        const contacts = [v('bPhone'), v('bInsta'), v('bWeb')].filter(Boolean);
+        $('#pContact').innerHTML = contacts.length ?
+          contacts.map(c => `<span>${esc(c)}</span>`).join('') :
+          '<span>Phone · Instagram · Website</span>';
+        renderSummary();
+      }
+
+      function readFile(input, cb) {
+        const file = input.files[0];
+        if (!file) return;
+        if (file.size > 3 * 1024 * 1024) {
+          toast('Please upload an image under 3MB.');
+          input.value = '';
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = () => cb(reader.result, file.name);
+        reader.readAsDataURL(file);
+      }
+      /* ==========================================================
+         ORDER → WHATSAPP
+         ========================================================== */
+      function placeOrder() {
+        if (!state.picked.size) {
+          toast('Please select at least one festival or event.');
+          location.hash = '#festivals';
+          return;
+        }
+        const bName = $('#bName').value.trim();
+        const bPhone = $('#bPhone').value.trim();
+        if (!bName || !bPhone) {
+          toast('Please add your business name and phone in the Brand Kit.');
+          location.hash = '#brand';
+          return;
+        }
+        const cName = $('#cName').value.trim();
+        if (!cName) {
+          toast('Please enter your name in Your Details.');
+          $('#cName').focus();
+          return;
+        }
+        const {
+          p,
+          count,
+          extra,
+          total
+        } = calc();
+        const lines = [
+          `*New Festival Post Order* 🪔`,
+          ``,
+          `*Plan:* ${p.name} (${fmt(p.price)}/mo)`,
+          `*Business:* ${bName}`,
+          `*Phone:* ${bPhone}`,
+          $('#bTagline').value.trim() && `*Tagline:* ${$('#bTagline').value.trim()}`,
+          $('#bEmail').value.trim() && `*Email:* ${$('#bEmail').value.trim()}`,
+          $('#bWeb').value.trim() && `*Website:* ${$('#bWeb').value.trim()}`,
+          $('#bInsta').value.trim() && `*Instagram:* ${$('#bInsta').value.trim()}`,
+          $('#bAddress').value.trim() && `*City/Address:* ${$('#bAddress').value.trim()}`,
+          `*Style:* ${document.querySelector('input[name="style"]:checked').value}`,
+          `*Colors:* ${$('#bPrimary').value} / ${$('#bSecond').value}`,
+          ``,
+          `*Customer:* ${cName}${$('#cCity').value.trim() ? ', ' + $('#cCity').value.trim() : ''}`,
+          ``,
+          `*Festivals & Events (${count}):*`,
+          ...[...state.picked].map(id => `• ${FESTS[id].e} ${FESTS[id].n} (${MONTHS[FESTS[id].m]})`),
+          ``,
+          extra ? `*Extra images:* ${extra} × ${fmt(EXTRA_FEE)} = ${fmt(extra*EXTRA_FEE)}` : null,
+          `*Total: ${fmt(total)}/mo*`,
+          ``,
+          $('#cNote').value.trim() && `*Notes:* ${$('#cNote').value.trim()}`,
+          `_I will share my logo & banner in this chat._`
+        ].filter(l => l !== null && l !== false);
+        const url = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
+        window.open(url, '_blank', 'noopener');
+        toast('Opening WhatsApp. Share your logo & banner there to confirm.');
+      }
+      /* ==========================================================
+         EVENTS
+         ========================================================== */
+      // Festival grid toggle
+      $('#grid').addEventListener('click', e => {
+        const btn = e.target.closest('.fcard');
+        if (!btn) return;
+        const id = +btn.dataset.id;
+        state.picked.has(id) ? state.picked.delete(id) : state.picked.add(id);
+        renderAll();
+      });
+      // Category chips
+      $('#chips').addEventListener('click', e => {
+        const btn = e.target.closest('.chip');
+        if (!btn) return;
+        state.cat = btn.dataset.cat;
+        renderChips();
+        renderGrid();
+      });
+      // Search & sort
+      $('#search').addEventListener('input', e => {
+        state.q = e.target.value.toLowerCase().trim();
+        renderGrid();
+      });
+      $('#sort').addEventListener('change', e => {
+        state.sort = e.target.value;
+        renderGrid();
+      });
+      // Plan selection
+      $('#planGrid').addEventListener('click', e => {
+        const card = e.target.closest('.plan');
+        if (!card) return;
+        state.plan = card.dataset.plan;
+        renderPlans();
+        updateDock();
+        renderSummary();
+        toast(`${PLANS[state.plan].name} plan selected.`);
+      });
+      $('#planGrid').addEventListener('keydown', e => {
+        if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('plan')) {
+          e.preventDefault();
+          e.target.click();
+        }
+      });
+      // Remove from summary
+      $('#sumList').addEventListener('click', e => {
+        const btn = e.target.closest('[data-rm]');
+        if (!btn) return;
+        state.picked.delete(+btn.dataset.rm);
+        renderAll();
+      });
+      // Brand form
+      ['bName', 'bTagline', 'bPhone', 'bEmail', 'bWeb', 'bInsta', 'bAddress', 'bPrimary', 'bSecond'].forEach(id => {
+        $('#' + id).addEventListener('input', () => {
+          renderPreview();
+        });
+      });
+      document.querySelectorAll('input[name="style"]').forEach(r => r.addEventListener('change', renderPreview));
+      $('#pFest').addEventListener('change', renderPreview);
+      $('#bName').addEventListener('input', renderSummary);
+      $('#logoIn').addEventListener('change', function() {
+        readFile(this, (url, name) => {
+          state.logo = url;
+          $('#logoText').textContent = '✓ ' + name;
+          renderPreview();
+        });
+      });
+      $('#bannerIn').addEventListener('change', function() {
+        readFile(this, (url, name) => {
+          state.banner = url;
+          $('#bannerText').textContent = '✓ ' + name;
+          renderPreview();
+        });
+      });
+      // Order
+      $('#orderBtn').addEventListener('click', placeOrder);
+      // Mobile menu
+      const burger = $('#burger'),
+        menu = $('#menu');
+      burger.addEventListener('click', () => {
+        const open = menu.classList.toggle('open');
+        burger.setAttribute('aria-expanded', open);
+        burger.textContent = open ? '✕' : '☰';
+      });
+      menu.addEventListener('click', e => {
+        if (e.target.tagName === 'A') {
+          menu.classList.remove('open');
+          burger.setAttribute('aria-expanded', false);
+          burger.textContent = '☰';
+        }
+      });
+      // Nav background on scroll
+      const nav = $('#nav');
+      const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+      window.addEventListener('scroll', onScroll, {
+        passive: true
+      });
+      onScroll();
+      // Scroll reveal animations
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(en => {
+          if (en.isIntersecting) {
+            en.target.classList.add('in');
+            io.unobserve(en.target);
+          }
+        });
+      }, {
+        threshold: .12
+      });
+      $$('.reveal').forEach(el => io.observe(el));
+      /* ==========================================================
+         INIT
+         ========================================================== */
+      $$('[data-total]').forEach(el => el.textContent = FESTS.length + '+');
+      $('#year').textContent = new Date().getFullYear();
+      renderChips();
+      renderPlans();
+      renderAll();
+      renderPreview();
+    </script>
+  </body>
+</html>
